@@ -1,5 +1,5 @@
 locals {
-  org         = "tf-core"
+  org         = "doloop"
   project     = "gallery-ec2"
   environment = var.env
 
