@@ -69,7 +69,7 @@ locals {
     name = "app"
 
     #bucket = "${local.namespace}-app-{UNIQUE-S3BUCKET-PREFIX}"
-    bucket = "${local.namespace}-app-kdt18"
+    bucket        = "${local.namespace}-app-kdt18"
     force_destroy = true
 
     public_access_block = {
